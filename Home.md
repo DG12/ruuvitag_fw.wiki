@@ -1,0 +1,1 @@
+Please refer to the wiki page at https://github.com/ruuvi/ruuvitag_fw/wiki
